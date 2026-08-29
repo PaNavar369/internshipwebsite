@@ -1,0 +1,292 @@
+/* =========================
+   GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f9fb;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav h2 {
+    font-size: 22px;
+    color: #111827;
+}
+
+nav div {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4b5563;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+header {
+    min-height: 85vh;
+    padding: 100px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background:
+        linear-gradient(
+            135deg,
+            #eff6ff,
+            #ffffff
+        );
+}
+
+header h1 {
+    font-size: 65px;
+    max-width: 850px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+    color: #111827;
+}
+
+header p {
+    font-size: 20px;
+    max-width: 700px;
+    color: #4b5563;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+section {
+    padding: 90px 10%;
+}
+
+section h2 {
+    font-size: 38px;
+    margin-bottom: 30px;
+    color: #111827;
+}
+
+section > p {
+    max-width: 750px;
+    font-size: 17px;
+    color: #4b5563;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+#about {
+    background: white;
+}
+
+
+/* =========================
+   PROJECTS
+========================= */
+
+#projects {
+    background: #f8f9fb;
+}
+
+.project {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #e5e7eb;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.project h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #111827;
+}
+
+.project p {
+    color: #6b7280;
+}
+
+
+/* =========================
+   FLYRANK SECTION
+========================= */
+
+section:nth-of-type(2) {
+    background: #111827;
+    color: white;
+}
+
+section:nth-of-type(2) h2,
+section:nth-of-type(2) p {
+    color: white;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+/* Contact Form */
+
+form {
+    max-width: 600px;
+    margin-top: 25px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #333;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    background: #222;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #444;
+}
+#contact {
+    background: white;
+}
+
+#contact p {
+    margin-bottom: 12px;
+}
+
+#contact a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #111827;
+    color: #9ca3af;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        padding: 18px 6%;
+    }
+
+    nav div {
+        gap: 15px;
+    }
+
+    header {
+        min-height: 75vh;
+        padding: 80px 8%;
+    }
+
+    header h1 {
+        font-size: 42px;
+    }
+
+    header p {
+        font-size: 17px;
+    }
+
+    section {
+        padding: 65px 8%;
+    }
+
+    section h2 {
+        font-size: 32px;
+    }
+
+}
