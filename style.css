@@ -246,11 +246,122 @@ form button:hover {
    FOOTER
 ========================= */
 
+
 footer {
-    background: #111827;
-    color: #9ca3af;
-    text-align: center;
-    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.flyrank-badge {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    width: 184px;
+    height: 184px;
+    padding: 18px;
+
+    background: #ffffff;
+    border: 1px solid #dde4e7;
+    border-radius: 20px;
+
+    text-decoration: none;
+    color: #051f21;
+
+    box-shadow: 0 1px 2px rgba(5, 31, 33, 0.05);
+}
+
+.badge-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.flyrank-logo {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #051f21;
+    color: #54e399;
+
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.verified-icon {
+    width: 18px;
+    height: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1.5px solid #1a7a4a;
+    border-radius: 50%;
+
+    color: #1a7a4a;
+    font-size: 12px;
+}
+
+.badge-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.badge-label {
+    margin: 0;
+
+    font-family: monospace;
+    font-size: 8.5px;
+    font-weight: 700;
+
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+
+    color: rgba(5, 31, 33, 0.5);
+}
+
+.badge-content h3 {
+    margin: 0;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #051f21;
+}
+
+.badge-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    padding-top: 12px;
+    border-top: 1px solid #e4eaed;
+}
+
+.badge-bottom p {
+    margin: 0;
+
+    font-size: 11px;
+    color: rgba(5, 31, 33, 0.5);
+}
+
+.badge-bottom span {
+    font-size: 11.5px;
+    color: #1a7a4a;
+}
+
+.copyright {
+    margin: 0;
 }
 
 
